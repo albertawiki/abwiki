@@ -116,15 +116,22 @@
       "year": 2023,
       "fiscalYear": "2023-24",
       "royaltiesMillions": 19045,
-      "totalRevenueMillions": 76323,
-      "share": 25.0
+      "totalRevenueMillions": 77124,
+      "share": 24.7
     },
     {
       "year": 2024,
       "fiscalYear": "2024-25",
       "royaltiesMillions": 21808,
-      "totalRevenueMillions": 81235,
+      "totalRevenueMillions": 81356,
       "share": 26.8
+    },
+    {
+      "year": 2025,
+      "fiscalYear": "2025-26",
+      "royaltiesMillions": 17756,
+      "totalRevenueMillions": 79888,
+      "share": 22.2
     }
   ]
 }
